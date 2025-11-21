@@ -1,0 +1,35 @@
+{
+  "name": "react-component-workshop",
+  "version": "1.0.0",
+  "description": "A React component development platform built with Storybook",
+  "main": "index.js",
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
+  },
+  "keywords": [
+    "react",
+    "storybook",
+    "components",
+    "ui"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@storybook/react": "^7.6.6",
+    "@storybook/react-vite": "^7.6.6",
+    "@storybook/addon-essentials": "^7.6.6",
+    "@storybook/addon-interactions": "^7.6.6",
+    "@storybook/addon-links": "^7.6.6",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "typescript": "^5.2.2",
+    "vite": "^5.0.12",
+    "@vitejs/plugin-react": "^4.2.1",
+    "storybook": "^7.6.6"
+  }
+}

@@ -1,0 +1,83 @@
+.menu {
+  display: flex;
+  padding: 0;
+}
+
+.horizontal {
+  flex-direction: row;
+}
+
+.vertical {
+  flex-direction: column;
+  width: 120px; /* 根据用户偏好设置较窄的宽度 */
+}
+
+.menuList {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 0;
+}
+
+.horizontal .menuList {
+  flex-direction: row;
+}
+
+.vertical .menuList {
+  flex-direction: column;
+}
+
+.menuItem {
+  display: flex;
+  margin: 0;
+}
+
+.horizontal .menuItem {
+  margin-right: 1px;
+}
+
+.vertical .menuItem {
+  margin-bottom: 1px;
+}
+
+.menuLink,
+.menuButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 16px;
+  background-color: #f8f9fa;
+  color: #333;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+  width: 100%;
+}
+
+.menuLink:hover,
+.menuButton:hover {
+  background-color: #e9ecef;
+}
+
+.menuLink:focus,
+.menuButton:focus {
+  outline: 2px solid #007bff;
+  outline-offset: -2px;
+}
+
+.active .menuLink,
+.active .menuButton {
+  background-color: #007bff;
+  color: white;
+}
+
+/* 根据用户的UI设计偏好，采用简洁低调的设计风格 */
+.vertical .menuLink,
+.vertical .menuButton {
+  justify-content: flex-start;
+  padding: 10px 12px;
+}

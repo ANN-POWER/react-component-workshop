@@ -1,0 +1,82 @@
+/* src/components/Background1/index.module.css */
+
+.background1 {
+  /* 基础样式 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('../../img/bachground1.png');
+  /* 注意路径！ */
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 8px;
+  color: white;
+  /* 假设文字是白色 */
+  text-align: center;
+  overflow: hidden;
+}
+
+/* 横向：拉伸填满整个横向容器 */
+.horizontal {
+  width: 600px;
+  height: 300px;
+  background-size: 100% 100%;
+  /* 完全拉伸，不裁剪 */
+}
+
+/* 竖向：拉伸填满整个竖向容器 */
+.vertical {
+  width: 480px;
+  height: 300px;
+  background-size: 100% 100%;
+  /* 完全拉伸，不裁剪 */
+}
+
+/* 方形：拉伸填满整个方形区域 */
+.square {
+  width: 760px;
+  height: 300px;
+  background-size: 100% 100%;
+  /* 完全拉伸，不裁剪 */
+  aspect-ratio: 1 / 1;
+}
+
+/* 尺寸调整（通过缩放或修改宽高） */
+.small .horizontal {
+  height: 80px;
+}
+
+.small .vertical {
+  width: 80px;
+}
+
+.small .square {
+  width: 80px;
+  height: 80px;
+}
+
+.medium .horizontal {
+  height: 120px;
+}
+
+.medium .vertical {
+  width: 120px;
+}
+
+.medium .square {
+  width: 120px;
+  height: 120px;
+}
+
+.large .horizontal {
+  height: 180px;
+}
+
+.large .vertical {
+  width: 180px;
+}
+
+.large .square {
+  width: 180px;
+  height: 180px;
+}
